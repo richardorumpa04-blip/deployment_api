@@ -1,0 +1,177 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    padding-bottom: 40px;
+    background: transparent;
+}
+
+/* Login page styles */
+.login-page {
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    /* layered radial accents + soft gradient to cover full screen */
+    background: radial-gradient(1200px 600px at 10% 30%, rgba(96, 165, 250, 0.14), transparent 18%),
+        radial-gradient(900px 500px at 90% 70%, rgba(124, 58, 237, 0.10), transparent 20%),
+        linear-gradient(90deg, #eef2ff 0%, #fff7ed 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.login-hero {
+    padding: 48px 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.login-card {
+    border-radius: 12px;
+}
+
+.hero-illustration svg {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 12px;
+}
+
+.login-card .form-control {
+    border-radius: 8px;
+    padding: 14px;
+}
+
+.login-card .btn-primary {
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    border: none;
+    box-shadow: 0 10px 30px rgba(37, 99, 235, 0.12);
+    transition: transform .16s ease, filter .12s ease;
+}
+
+.login-card .btn-primary:hover {
+    transform: translateY(-2px);
+    filter: brightness(.98);
+}
+
+.login-card .small {
+    color: #6b7280;
+}
+
+.login-card .text-muted {
+    color: #6b7280;
+}
+
+
+/* Card style for dashboard */
+.card {
+    border: 0;
+    border-radius: 10px;
+}
+
+.card-header {
+    border-bottom: 1px solid #eef1f4;
+}
+
+.card .table-responsive {
+    padding: 0.75rem 1rem;
+}
+
+/* Table tweaks */
+#items-table th {
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+#items-table tbody tr:hover {
+    background: #fbfbfb;
+}
+
+#items-table td,
+#items-table th {
+    vertical-align: middle;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.05rem;
+}
+
+.price-col {
+    font-weight: 600;
+    color: #0b5ed7;
+}
+
+#userInfo {
+    font-size: 0.95rem;
+}
+
+/* make modal inputs slightly larger */
+.modal .form-control {
+    font-size: 0.95rem;
+}
+
+/* Thumbnails and image column */
+.thumb {
+    display: inline-block;
+    width: 96px;
+    height: 64px;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.thumb:hover {
+    transform: scale(1.06);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* larger thumbnail on wider screens */
+@media (min-width: 992px) {
+    .thumb {
+        width: 140px;
+        height: 96px;
+    }
+}
+
+/* center image column content */
+#items-table td:nth-child(3),
+#items-table th:nth-child(3) {
+    text-align: center;
+    vertical-align: middle;
+    width: 160px;
+}
+
+/* make table rows and card look lighter and modern */
+.card {
+    background: #ffffff;
+}
+
+.card .card-header {
+    background: #ffffff;
+    border-bottom: 1px solid #f1f3f5;
+}
+
+
+/* responsive adjustments */
+@media (max-width: 768px) {
+    .card-header h5 {
+        font-size: 1rem;
+    }
+
+    .price-col {
+        font-size: 0.95rem;
+    }
+}
